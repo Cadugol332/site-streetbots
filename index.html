@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🤖 StreetBots | Bots Discord & Sites</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">🤖</div>
+                <span>Street</span>Bots
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#home">🏠 Início</a></li>
+                    <li><a href="#bots">🤖 Bots</a></li>
+                    <li><a href="#sites">💻 Sites</a></li>
+                    <li><a href="#contato">📞 Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>StreetBots <span>Solutions</span></h1>
+                <p>Soluções digitais premium para sua comunidade e negócio online</p>
+                <div class="hero-buttons">
+                    <a href="#bots" class="btn-primary">Ver Bots</a>
+                    <a href="#sites" class="btn-secondary">Ver Sites</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bots Section -->
+    <section class="bots-section" id="bots">
+        <div class="container">
+            <div class="section-header">
+                <h2>Bots para <span>Discord</span></h2>
+                <p>Automatize e melhore seu servidor com nossos bots especializados</p>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Bot Avançado -->
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Bot Avançado</h3>
+                    <p>Recursos completos para comunidades em crescimento.</p>
+                    <ul class="product-features">
+                        <li><i class="fas fa-check"></i> Moderação completa</li>
+                        <li><i class="fas fa-check"></i> +50 comandos</li>
+                        <li><i class="fas fa-check"></i> Sistema de economia</li>
+                        <li><i class="fas fa-check"></i> Dashboard web</li>
+                    </ul>
+                    <div class="product-price">
+                        <span class="price">R$ 59,90</span>
+                        <span class="period">/mês</span>
+                    </div>
+                    <button class="btn-primary" onclick="openWhatsApp('Bot Avançado')">
+                        <i class="fab fa-whatsapp"></i> Solicitar
+                    </button>
+                </div>
+                
+                <!-- BOT PERSONALIZADO -->
+                <div class="product-card premium">
+                    <div class="product-badge">Premium</div>
+                    <div class="product-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>Bot Personalizado</h3>
+                    <p class="highlight">Bot Full para o seu servidor</p>
+                    <p>Desenvolvemos um bot exclusivo com todas as funcionalidades que você precisa.</p>
+                    <ul class="product-features">
+                        <li><i class="fas fa-check"></i> Design personalizado</li>
+                        <li><i class="fas fa-check"></i> Comandos exclusivos</li>
+                        <li><i class="fas fa-check"></i> Integrações especiais</li>
+                        <li><i class="fas fa-check"></i> Suporte prioritário</li>
+                    </ul>
+                    <div class="product-price custom">
+                        <span class="price">Valor a combinar</span>
+                    </div>
+                    <button class="btn-primary" onclick="openWhatsApp('Bot Personalizado')">
+                        <i class="fab fa-whatsapp"></i> Solicitar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sites Section -->
+    <section class="sites-section" id="sites">
+        <div class="container">
+            <div class="section-header">
+                <h2>Criação de <span>Sites</span></h2>
+                <p>Desenvolvemos sites modernos e otimizados para resultados</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- SITE PERSONALIZADO -->
+                <div class="service-card">
+                    <h3>Site Personalizado</h3>
+                    <p>Desenvolvimento de site exclusivo para sua necessidade específica.</p>
+                    <ul class="service-features">
+                        <li>Design único</li>
+                        <li>Funcionalidades custom</li>
+                        <li>Otimização avançada</li>
+                        <li>Suporte 12 meses</li>
+                    </ul>
+                    <div class="service-price custom">
+                        <span>Valor a combinar</span>
+                        <div class="price">Personalizado</div>
+                    </div>
+                    <button class="btn-primary" onclick="openWhatsApp('Site Personalizado')">
+                        <i class="fab fa-whatsapp"></i> Solicitar
+                    </button>
+                </div>
+                
+                <!-- Chatbot WhatsApp -->
+                <div class="service-card chatbot">
+                    <div class="service-badge">Novo</div>
+                    <h3>Chatbot WhatsApp</h3>
+                    <p class="highlight">Para a sua empresa</p>
+                    <p>Automatize atendimentos e vendas no WhatsApp para sua empresa.</p>
+                    <ul class="service-features">
+                        <li>Respostas automáticas</li>
+                        <li>Integração com CRM</li>
+                        <li>Vendas automáticas</li>
+                        <li>Suporte 24/7</li>
+                    </ul>
+                    <div class="service-price custom">
+                        <span>Valor a combinar</span>
+                        <div class="price">Personalizado</div>
+                    </div>
+                    <button class="btn-primary" onclick="openWhatsApp('Chatbot WhatsApp')">
+                        <i class="fab fa-whatsapp"></i> Solicitar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Por que escolher a <span>StreetBots</span>?</h2>
+                    <p>Somos especialistas em desenvolvimento de bots para Discord e criação de sites. Entregamos soluções que realmente funcionam e geram resultados.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <div class="stat-number">150+</div>
+                            <div class="stat-label">Bots Criados</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">80+</div>
+                            <div class="stat-label">Sites Entregues</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Satisfação</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="contact-section" id="contato">
+        <div class="container">
+            <div class="section-header">
+                <h2>Entre em <span>Contato</span></h2>
+                <p>Pronto para começar seu projeto?</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Fale Conosco</h3>
+                    <p>Respondemos em até 2 horas úteis.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>WhatsApp</h4>
+                                <p>(51) 99423-2475</p>
+                                <a href="https://wa.me/5551994232475?text=Olá! Gostaria de mais informações sobre os serviços da StreetBots" class="btn-whatsapp" target="_blank">
+                                    <i class="fab fa-whatsapp"></i> Chamar no WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-discord"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Discord</h4>
+                                <p>https://discord.gg/QDvXJ8dq</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>streetbots0@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Mensagem Rápida</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Seu nome" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Seu email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="service" required>
+                                <option value="" disabled selected>Serviço de interesse</option>
+                                <option value="bot">Bot para Discord</option>
+                                <option value="site">Criação de Site</option>
+                                <option value="chatbot">Chatbot WhatsApp</option>
+                                <option value="personalizado">Personalizado</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" rows="3" placeholder="Conte sobre seu projeto..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">🤖</div>
+                        <span>Street</span>Bots
+                    </a>
+                    <p>Soluções digitais de alta qualidade</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Serviços</h4>
+                    <ul>
+                        <li><a href="#bots">🤖 Bots Discord</a></li>
+                        <li><a href="#sites">💻 Criação de Sites</a></li>
+                        <li><a href="#sites">🤖 Chatbot WhatsApp</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li><i class="fab fa-whatsapp"></i> (51) 99423-2475</li>
+                        <li><i class="fab fa-discord"></i> https://discord.gg/QDvXJ8dq</li>
+                        <li><i class="fas fa-envelope"></i> streetbots0@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 StreetBots. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Função para abrir WhatsApp com mensagem específica
+        function openWhatsApp(service) {
+            const message = `Olá! Gostaria de solicitar um orçamento para: ${service}`;
+            const phone = '5551994232475'; // Substitua pelo seu número
+            const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>
